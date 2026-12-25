@@ -1,4 +1,4 @@
 let corFavorita = "azul";
-corFavorita = "preto";
+// corFavorita = "preto";
 
 console.log(corFavorita);
