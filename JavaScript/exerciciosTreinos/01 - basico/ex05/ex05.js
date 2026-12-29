@@ -5,3 +5,5 @@ const disponivel = 5;
 
 const mensagem =
   "O ${nomeProduto} está ${preco} o quilo. A caixa tem ${quantidade} e só tem ${disponivel} caixas.";
+
+console.log(mensagem);
