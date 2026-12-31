@@ -4,3 +4,5 @@ function calcularDesconto() {
 
   return (preco * 100) / descontoPorcento;
 }
+
+console.log(calcularDesconto());
